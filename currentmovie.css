@@ -1,0 +1,145 @@
+.date-strip {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.date-card {
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #1e1e1e;
+  color: #aaa;
+  text-align: center;
+  min-width: 70px;
+  transition: 0.3s;
+}
+
+.date-card small {
+  display: block;
+  font-size: 12px;
+}
+
+.date-card.active {
+  background: #f84464;   /* BookMyShow red */
+  color: #fff;
+}
+
+.date-card:hover {
+  transform: scale(1.05);
+}
+.mainSeatCont  {
+background-color: rgba(21, 22, 23, 0.89);
+  height: 100%;
+  padding: 3rem 3rem;
+  display: flex;
+
+justify-content:space-around;
+  position: relative;
+  min-width: 100%;
+  overflow-x: auto;
+  margin: 20% auto;
+}
+.mainSeatCont #moviedetails{
+background-color: rgb(72, 76, 79);
+  height: 30%;
+  width: 30%;
+ }
+ .mainSeatCont #movie-info{
+    background-color: transparent;
+    height: 80% ;
+    width: 50%;
+    margin-bottom: 50px;
+ }
+ .mainSeatCont #movie-info #brief{
+    text-align: center;
+    color: white;
+    padding: 20px;
+ }
+ .mainSeatCont #movie-info #para{
+    text-align: center;
+       color: white;
+    padding: 20px;
+ }
+ .container .confirmCont .rightTopCont {
+  display: flex;
+  flex-direction: column;
+  justify-content:space-around;
+  align-items: flex-start;
+  border-bottom: 1px solid #c4c4c4;
+ margin-top: 40px;
+}
+
+.container .confirmCont .movieInfo div {
+  margin-bottom: 2rem;
+}
+.container .confirmCont .movieInfo p {
+  color: #bdbaba;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  font-size: 18px;
+  margin-bottom: 0.2rem;
+}
+
+.container .confirmCont .selectMovie select {
+  padding: 0.375rem 0.75rem;
+  border: 1px solid #c4c4c4;
+  outline: none;
+  width: 100%;
+  font-size:20px;
+  border-radius: 3px;
+  color: #f70707;
+  font-family: inherit;
+  margin-top: 0.4rem;
+  background-color: transparent;
+}
+.container .confirmCont .movieInfo h1 {
+  color: #fdfafa;
+  margin-bottom: 0.8rem;
+}
+.container .confirmCont .selectMovie p{
+    color: #fdfafa;
+}
+
+.container .confirmCont .rightBottomCont{
+    height: 250px;
+}
+.container .confirmCont .rightBottomCont .buttonCont {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 1rem;
+margin-top: 40px;
+height: 80%;
+}
+.container .confirmCont .rightBottomCont .buttonCont button {
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: #fff;
+  border-radius: 4px;
+}
+.container .confirmCont .rightBottomCont .buttonCont .cancelBtn button {
+  background-color: crimson;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+
+}
+.container .confirmCont .rightBottomCont .buttonCont .cancelBtn button:hover {
+  background-color: rgb(204, 0, 41);
+  transition: 0.3s ease background-color;
+}
+.container .confirmCont .rightBottomCont .buttonCont .proceedBtnEl button {
+  background-color: lightgreen;
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+  transition: 0.3s ease background-color;
+
+}
+.container
+  .confirmCont
+  .rightBottomCont
+  .buttonCont
+  .proceedBtnEl
+  button:hover {
+  background-color: rgba(84, 216, 84, 0.808);
+}
