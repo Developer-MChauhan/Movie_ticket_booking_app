@@ -133,7 +133,7 @@ proceedBtn.addEventListener("click", () => {
   }
 
   // redirect to next page with same movie
-  window.location.href = `index.html?movie=${movieKey}`;
+  window.location.href = `finalpage.html?movie=${movieKey}`;
 });
 
 function uncancelSeats() {

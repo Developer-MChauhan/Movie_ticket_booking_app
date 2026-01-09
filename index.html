@@ -1,188 +1,162 @@
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css"></style>
-   
+    <meta charset="UTF-8">
+    <title>Movie Ticket Booking</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
 
-    <section id="section">
-    <div class="container">
-      <!-- leftCont -->
-      <div class="leftCont">
-        <div class="leftMainCont">
-          <div class="legendContainer">
-            <ul>
-              <li>
-                <div class="seat legend"></div>
-                <small>Available</small>
-              </li>
-              <li>
-                <div class="seat legend selected"></div>
-                <small>Selected</small>
-              </li>
-              <li>
-                <div class="seat legend occupied"></div>
-                <small>Occupied</small>
-              </li>
-            </ul>
-          </div>
-          <!-- seat Container -->
-          <div class="mainSeatCont">
-            <div class="screen">
-              <small>SCREEN</small>
+    <!-- Navbar -->
+    <header class="navbar">
+        <h1 class="logo">🎥 MovieBook</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Movies</a>
+            <a href="#">Theatres</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <!--Slider -->
+<section class="slider">
+  <div class="slides">
+    <img src="images/dhurander.jpg" class="slide active">
+    <img src="images/ikkis.jpg" class="slide">
+    <img src="images/avatar.jpg" class="slide">
+     
+        
+  </div>
+</section>
+
+
+  
+
+    <!-- Movies Section -->
+    <section class="movie-catagories">
+        <h2>Catagories</h2>
+
+        <div class="movie-container-catagories">
+            <div class="movie-card-catagories">
+                <img src="images/action.webp" alt="Movie">
+                <h3>Action Movies</h3>
+               
+                <button > <a href="#showing-action">Explore Movies</a></button>
             </div>
-            <div class="seatCont" id="seatCont">
-              <div class="seatRowCont1 seatRowCont">
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-              </div>
-              <div class="seatRowCont2 seatRowCont">
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-              </div>
-              <div class="seatRowCont3 seatRowCont">
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-                <div class="row">
-                  <div class="seat"></div>
-                  <div class="seat occupied"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                  <div class="seat"></div>
-                </div>
-              </div>
+
+        <div class="movie-card-catagories">
+                <img src="images/horror.webp" alt="Movie">
+                <h3>Horror Movies</h3>
+                
+                <button><a href="#showing-Horror">Explore Movies</a></button>
             </div>
-          </div>
+
+            <div class="movie-card-catagories">
+                <img src="images/romantic.webp" alt="Movie">
+                <h3>Romantic Movies</h3>
+               
+                <button>Explore Movies</button>
+            </div>
+
+            <div class="movie-card-catagories">
+                <img src="images/comedy.webp" alt="Movie">
+                <h3>Comedy Movies</h3>
+                
+               <button>Explore Movies</button>
+            </div>
+             <div class="movie-card-catagories">
+                <img src="images/thriller.webp" alt="Movie">
+                <h3>Thriller Movies</h3>
+              
+              <button>Explore Movies</button>
+            </div>
+             
         </div>
-      </div>
-      <!-- Right Cont -->
-      <div class="rightCont">
-        <div class="confirmCont">
-          <div class="rightTopCont" id="movieDetails">
-            <!-- moviename -->
+    </section>
 
-            <div class="movieInfo">
-              <div class="selectMovie">
-                <label>
-                  <p>Select Your Movie</p>
-                  <select id="selectMovie"></select>
-                </label>
-              </div>
-              <div class="movieName">
-                <p>MOVIE NAME</p>
-                <h1 id="movieName">flash</h1>
-              </div>
-              <div class="moviePrice">
-                <p>MOVIE PRICE</p>
-                <h1 id="moviePrice">$ 7</h1>
-              </div>
-              <div class="dateCont">
-                <p>Date</p>
-                <h2 class="date">01 Jan 2026</h2>
+    <!--Action Movies-->
+    <section class="movies" id="showing-action">
+        <h2>Action Movies</h2>
 
-              </div>
+        <div class="movie-container">
+            <div class="movie-card">
+                <img src="images/action.webp" alt="Movie">
+                <h3>Kantara</h3>
+                <p>⭐ 8.5/10</p>
+                <a href="Currentmovie.html?movie=Kantara"><button>Book Now</button></a>
             </div>
-          </div>
-          <div class="rightBottomCont">
-            <div class="selectedSeatCont">
-              <p>SELECTED SEATS</p>
-              <div class="selectedSeatsHolder" id="selectedSeatsHolder">
-                <span class="noSelected">No Seat Selected</span>
-              </div>
-            </div>
-            <!-- Seat number and price -->
 
-            <div class="numberOfSeatsCont">
-              <div class="numberOfSeatEl">
-                <p style="color: white;"><span id="numberOfSeat">0</span> Seats(s)</p>
-              </div>
-              <div class="priceCont">
-                <p id="totalPrice">$ 0</p>
-              </div>
+            <div class="movie-card">
+                <img src="images/dhurandar.webp" alt="Movie">
+                <h3>Dhurandhar</h3>
+                <p>⭐ 7.9/10</p>
+                  <a href="Currentmovie.html?movie=Dhurandhar"><button>Book Now</button></a>
             </div>
-            <!-- button Cont -->
 
-            <div class="buttonCont">
-              <div class="cancelBtn">
-                <button id="cancelBtn">Cancel</button>
-              </div>
-              <div class="proceedBtnEl">
-                <button id="proceedBtn">Book Now</button>
-              </div>
+            <div class="movie-card">
+                <img src="images/holynight.webp" alt="Movie">
+                <h3>Holy Night</h3>
+                <p>⭐ 8.2/10</p>
+              <a href="Currentmovie.html?movie=Holynight"><button>Book Now</button></a>
             </div>
-          </div>
+             <div class="movie-card">
+                <img src="images/anaconda.webp" alt="Movie">
+                <h3>Anaconda</h3>
+                <p>⭐ 8.2/10</p>
+              <a href="Currentmovie.html?movie=Anaconda"><button>Book Now</button></a>
+            </div>
+             <div class="movie-card">
+                <img src="images/avatar.webp" alt="Movie">
+                <h3>Avatar</h3>
+                <p>⭐ 8.2/10</p>
+              <a href="Currentmovie.html?movie=Avatar"><button>Book Now</button></a>
+            </div>
         </div>
-      </div>
-    </div>
-  </section>
-  <script src= "javaScript.js"></script>
-  <script src="booking.js"></script>
+    </section>
+
+    <!--Horror Movies-->
+    <section class="movies" id="showing-Horror">
+        <h2>Horror Movies</h2>
+
+        <div class="movie-container">
+            <div class="movie-card">
+                <img src="images/hidden.webp" alt="Movie">
+                <h3>Hidden</h3>
+                <p>⭐ 8.5/10</p>
+                <a href="Currentmovie.html?movie=Hidden"><button>Book Now</button></a>
+            </div>
+
+            <div class="movie-card">
+                <img src="images/conjuring.webp" alt="Movie">
+                <h3>The Conjuring</h3>
+                <p>⭐ 7.9/10</p>
+              <a href="Currentmovie.html?movie=Conjuring"><button>Book Now</button></a>
+            </div>      
+
+            <div class="movie-card">
+                <img src="images/invisible.webp" alt="Movie">
+                <h3>The Invisible Man</h3>
+                <p>⭐ 8.2/10</p>
+              <a href="Currentmovie.html?movie=Invisible"><button>Book Now</button></a>
+            </div>
+             <div class="movie-card">
+                <img src="images/1920.webp" alt="Movie">
+                <h3>1920</h3>
+                <p>⭐ 8.2/10</p>
+             <a href="Currentmovie.html?movie=1920"><button>Book Now</button></a>
+            </div>
+             <div class="movie-card">
+                <img src="images/phoonk.webp" alt="Movie">
+                <h3>Phoonk</h3>
+                <p>⭐ 8.2/10</p>
+                <a href="Currentmovie.html?movie=Phoonk"><button>Book Now</button></a>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 MovieBook | All Rights Reserved</p>
+    </footer>
+<script src="index.js"></script>
 </body>
 </html>
