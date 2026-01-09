@@ -122,14 +122,7 @@ function cancelSeats() {
   updateSeats();
 }
 
-// proceedBtnEl.addEventListener("click", (e) => {
-//   if (takenSeats.length) {
-//     alert("Yayy! Your Seats has been booked");
-//     uncancelSeats();
-//   } else {
-//     alert("Oops no seat Selected");
-//   }
-// });
+
 
 const proceedBtn = document.getElementById("proceedBtn");
 
